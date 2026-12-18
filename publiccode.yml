@@ -1,0 +1,48 @@
+publiccodeYmlVersion: "0.8"
+name: HorseBattery Password Generator Laravel Package
+url: https://github.com/minvws/horsebattery-laravel
+softwareType: library
+developmentStatus: stable
+
+platforms:
+  - web
+
+categories:
+  - it-security
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: HorseBattery Password Generator Laravel Package
+    shortDescription: >-
+      Laravel service provider and facade for the HorseBattery password
+      generator.
+    longDescription: |
+      This Laravel package integrates the HorseBattery password generator into
+      Laravel applications. HorseBattery generates passphrases from random words
+      of a word list, inspired by XKCD comic 936. The package registers a
+      service provider that binds the password generator in the service
+      container, and a PasswordGenerator facade, both discovered automatically
+      by Laravel.
+    documentation: https://github.com/minvws/horsebattery-laravel#readme
+    features:
+      - Laravel service provider for the HorseBattery password generator
+      - PasswordGenerator facade
+      - Automatic Laravel package discovery
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
